@@ -1,0 +1,75 @@
+/* Profile Page Styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f1e67f;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#userDetails {
+  text-align: left;
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+#userDetails p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+#logoutBtn {
+  padding: 10px 24px;
+  background-color: #e23a3a;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+  margin-top: 30px;
+}
+
+#logoutBtn:hover {
+  background-color: #b82828;
+  transform: translateY(-2px);
+}
+
+/* Dark Mode */
+body.dark {
+  background-color: #121212;
+  color: #eee;
+}
+
+body.dark .container {
+  background-color: #1e1e1e;
+}
+
+body.dark #userDetails {
+  background-color: #2a2a2a;
+}
+
+body.dark #userDetails p {
+  color: #ccc;
+}
+
+body.dark #logoutBtn {
+  background-color: #ff5555;
+}
